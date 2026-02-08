@@ -1,0 +1,101 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+    "theme": "Hacker Nord",
+    "themes": [
+        {
+            "name": "Hacker Nord",
+            "tab": {
+                "background": "#242933",
+                "unfocusedBackground": "#242933"
+            },
+            "tabRow": {
+                "background": "#242933",
+                "unfocusedBackground": "#242933"
+            },
+            "window": {
+                "applicationTheme": "dark"
+            }
+        }
+    ],
+    "profiles": {
+        "defaults": {
+            "colorScheme": "Hacker Nord",
+            "font": {
+                "face": "Hack",
+                "size": 14
+            },
+            "cursorShape": "bar",
+            "cursorColor": "#88C0D0",
+            "padding": "8",
+            "antialiasingMode": "cleartype",
+            "useAcrylic": false,
+            "opacity": 100
+        },
+        "list": [
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoLogo",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "PowerShell",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            }
+        ]
+    },
+    "schemes": [
+        {
+            "name": "Hacker Nord",
+            "background": "#1D2128",
+            "foreground": "#D8DEE9",
+            "cursorColor": "#88C0D0",
+            "selectionBackground": "#4C566A",
+
+            "black": "#2E3440",
+            "brightBlack": "#4C566A",
+
+            "red": "#BF616A",
+            "brightRed": "#BF616A",
+
+            "green": "#A3BE8C",
+            "brightGreen": "#A3BE8C",
+
+            "yellow": "#EBCB8B",
+            "brightYellow": "#EBCB8B",
+
+            "blue": "#81A1C1",
+            "brightBlue": "#81A1C1",
+
+            "purple": "#B48EAD",
+            "brightPurple": "#B48EAD",
+
+            "cyan": "#88C0D0",
+            "brightCyan": "#8FBCBB",
+
+            "white": "#D8DEE9",
+            "brightWhite": "#ECEFF4"
+        }
+    ],
+    "actions": [
+        { "command": { "action": "switchToTab", "index": 0 }, "id": "User.switchToTab0", "keys": "ctrl+shift+1" },
+        { "command": { "action": "switchToTab", "index": 1 }, "id": "User.switchToTab1", "keys": "ctrl+shift+2" },
+        { "command": { "action": "switchToTab", "index": 2 }, "id": "User.switchToTab2", "keys": "ctrl+shift+3" },
+        { "command": { "action": "switchToTab", "index": 3 }, "id": "User.switchToTab3", "keys": "ctrl+shift+4" },
+        { "command": { "action": "switchToTab", "index": 4 }, "id": "User.switchToTab4", "keys": "ctrl+shift+5" },
+        { "command": { "action": "switchToTab", "index": 5 }, "id": "User.switchToTab5", "keys": "ctrl+shift+6" },
+        { "command": { "action": "switchToTab", "index": 6 }, "id": "User.switchToTab6", "keys": "ctrl+shift+7" },
+        { "command": { "action": "switchToTab", "index": 7 }, "id": "User.switchToTab7", "keys": "ctrl+shift+8" },
+        { "command": { "action": "switchToTab", "index": 8 }, "id": "User.switchToTab8", "keys": "ctrl+shift+9" },
+        { "command": { "action": "prevTab" }, "id": "User.prevTab", "keys": "ctrl+shift+[" },
+        { "command": { "action": "nextTab" }, "id": "User.nextTab", "keys": "ctrl+shift+]" },
+        { "command": { "action": "newTab" }, "id": "User.newTab", "keys": "ctrl+shift+t" },
+        { "command": "paste", "keys": "ctrl+shift+v" },
+        { "command": "copy", "keys": "ctrl+shift+c" }
+    ]
+}
